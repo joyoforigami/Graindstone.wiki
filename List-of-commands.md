@@ -1,3 +1,6 @@
+Here is a list of commands. When two elements are popped, they a is first popped and then b. 
+
+
 | Command   | Elements Popped | Description                            |
 |:---------:|:---------------:|----------------------------------------|
 | `$`       | a               | Prints **a** and ends execution.       |
