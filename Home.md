@@ -6,5 +6,5 @@ Graindstone and Graindlang are both the same thing, and the two names can be use
 Finally, I would like to note that Graindlang is named after Graindstone, not the other way around.
 
 Of course, it’s to be noted that neither the wiki nor the language is finished yet. Here’s a progress bar showing how much I’ve finished:
-##### ![](https://progress-bar.dev/12/?scale=400&width=400&title=amongus&suffix=)
+##### ![](https://progress-bar.dev/12/?scale=400&width=400&suffix=)
 This is on a 400 point progress bar. Each point means 1 command, plus 24 points for the basics, and 24 for documentation. Feel free to check back for live progress!
