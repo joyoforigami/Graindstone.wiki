@@ -22,4 +22,6 @@ Here is a list of commands. When two elements are popped, a is first popped and 
 | `8`       | -                   | Literal 8.                             |
 | `9`       | -                   | Literal 9.                             |
 | `ᵉ`       | a, b                | Exponentiation operator. Pushes `a ^ b`.|
+| `"`       | -                   | Starts and ends string literals.       |
+| `'`       | -                   | Starts a single character string literal. The character after the `'` will be interpreted as a string. The literal does not need to be ended with another `'`.  |
 
